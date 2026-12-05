@@ -1,0 +1,4 @@
+tier,transactions,frauds,fraud_rate,share_of_all_fraud
+High,407,50,0.1229,0.5
+Medium,2703,41,0.0152,0.41
+Low,4390,9,0.0021,0.09

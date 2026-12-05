@@ -1,0 +1,8 @@
+model,cv_pr_auc,val_pr_auc,val_roc_auc,val_recall@precision>=0.30,val_recall@precision>=0.50,val_recall_in_top_2pct
+LogReg (class_weight),,0.1389,0.8072,0.1064,0.0532,0.2553
+LogReg + SMOTE,,0.1389,0.8083,0.1064,0.0532,0.2553
+XGBoost (scale_pos_weight),0.1572,0.1347,0.7895,0.117,0.0532,0.234
+LightGBM (class_weight),0.1627,0.1321,0.7958,0.1064,0.0638,0.2447
+"LightGBM (ALL features, reference)",,0.1049,0.7952,0.0745,0.0213,0.2447
+XGBoost + SMOTE,,0.1047,0.7618,0.0851,0.0213,0.2234
+RandomForest (class_weight),,0.1029,0.7833,0.0319,0.0213,0.234

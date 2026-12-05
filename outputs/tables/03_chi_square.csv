@@ -1,0 +1,12 @@
+feature,chi2,p_value,significant_5pct
+high_risk_country_flag,1686.67,0.0,True
+vpn_detected,371.27,9.92332797612448e-83,True
+transaction_city,8.63,0.19543271382620506,False
+newdev,0.94,0.3327616808118622,False
+merchant_category,5.65,0.4630278926016552,False
+account_type,0.69,0.7092703867557277,False
+device_type,0.44,0.8023089426560273,False
+transaction_type,1.98,0.8523162737461336,False
+occupation,3.11,0.8749488372766799,False
+payment_channel,0.98,0.9134150125558752,False
+operating_system,0.29,0.9623386153924793,False

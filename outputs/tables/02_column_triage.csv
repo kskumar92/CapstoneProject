@@ -1,0 +1,23 @@
+column,role,auc_single,mutual_info
+investigation_cost,LEAKAGE (post-event),1.0,0.06536
+chargeback_amount,LEAKAGE (post-event),1.0,0.06536
+customer_complaints,LEAKAGE (post-event),0.8799,0.02344
+aml_watchlist_score,candidate feature,0.674,0.00362
+high_risk_country_flag,candidate feature,0.6683,0.00628
+vpn_detected,candidate feature,0.6081,0.00228
+customer_age,candidate feature,0.529,0.0
+beneficiary_added_last_30d,candidate feature,0.5187,0.00264
+branch_cluster_id,legacy,0.5181,0.00019
+average_balance,candidate feature,0.5151,0.0
+transaction_amount,candidate feature,0.5121,0.0
+avg_transaction_amount_30d,candidate feature,0.5112,0.00021
+annual_income,candidate feature,0.5107,0.0
+legacy_customer_code,legacy,0.5103,0.00031
+failed_login_attempts,candidate feature,0.51,0.00338
+customer_tenure_years,candidate feature,0.5083,0.00019
+device_age_days,candidate feature,0.5065,0.00083
+credit_score,candidate feature,0.5064,0.0
+campaign_id,legacy,0.5054,0.00033
+crm_reference_number,legacy,0.504,0.00026
+account_age_months,candidate feature,0.5034,0.0
+transaction_count_30d,candidate feature,0.5025,1e-05
